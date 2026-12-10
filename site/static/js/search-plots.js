@@ -39,12 +39,6 @@ searchInput.addEventListener('input', event => {
   searchJSON(query, searchPath);
 });
 
-// Add a focus event listener to the input field
-searchInput.addEventListener('focus', event => {
-  const query = searchInput.value;
-  searchInput.value = '';
-});
-
 // If the user is focused on the input field and presses the escape key, clear the search results
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && searchInput === document.activeElement) {
